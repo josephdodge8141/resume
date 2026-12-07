@@ -4,6 +4,8 @@ Edit [`resume.md`](resume.md) and generate a clean, single-column US Letter PDF 
 
 [View the generated sample PDF](resume.pdf)
 
+To make your own copy, select **Use this template** on GitHub. Choose your copy’s visibility before adding personal contact details.
+
 ## Build locally
 
 With [uv](https://docs.astral.sh/uv/getting-started/installation/) installed, run from the repo root:

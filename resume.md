@@ -16,7 +16,7 @@ Senior Software Engineer · Portland, OR · [alex@example.com](mailto:alex@examp
 
 *July 2018 – April 2022*
 
-- Moved billing reconciliation from a weekly manual process to a daily scheduled job with an exception queue for Finance.
+- Automated weekly billing reconciliation as a daily scheduled job, with an exception queue so Finance could focus on mismatches.
 - Added contract tests for two partner integrations, catching schema changes before they reached production.
 
 ## Skills
